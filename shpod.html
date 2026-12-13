@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <title>shPod</title>
 <meta name="claude:search" content="shPod, lecteur de musique argenté avec molette cliquable. On ajoute ses propres fichiers audio, puis on lit, met en pause et change de piste depuis l’écran du téléphone. Écran blanc avec pochette, titre, barre de progression et liste des morceaux.">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1, user-scalable=no">
 <style>
 :root{--page:#e9ebee;--ink:#1b1d20;--muted:#7d828a;--accent:#e8452a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--page:#0c0d0f}}
 :root[data-theme="dark"]{--page:#0c0d0f}
-*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;touch-action:manipulation;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 html,body{height:100%;margin:0}
 body{background:var(--page);display:flex;align-items:center;justify-content:center;font-family:-apple-system,"Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--ink)}
 .shpod{width:min(86vw,320px);aspect-ratio:200/370;border-radius:7% / 3.8%;padding:7.5% 8%;background:linear-gradient(100deg,#9ea1a6 0%,#e4e6e9 18%,#f6f7f8 40%,#d3d5d8 70%,#9c9fa4 100%);box-shadow:0 20px 50px rgba(0,0,0,.35),inset 0 0 0 1px rgba(255,255,255,.5);display:flex;flex-direction:column;align-items:center;gap:6%}
